@@ -1,0 +1,39 @@
+# Unreal build products and local caches
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Local IDE/user state
+.vs/
+.idea/
+*.suo
+*.user
+*.opensdf
+*.sdf
+
+# Logs and crash dumps
+*.log
+*.stackdump
+
+# Generated local tool/cache folders
+.claude/
+.codex/
+.hyperai/
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+
+# --- Large re-importable Fab marketplace packs (re-download from Fab; too big for plain git) ---
+/Content/ParagonMorigesh/
+/Content/ParagonTwinblast/
+/Content/ParagonKallari/
+/Content/Advanced_Auto_Material/
+/Content/Realistic_Starter_VFX_Pack_Vol2/
+/Content/FreeAnimationLibrary/
+# Fantastic Village pack: track only the arena map we authored, not the heavy source assets
+/Content/Fantastic_Village_Pack/*
+!/Content/Fantastic_Village_Pack/maps/
+# Baked lighting data is large and regenerable
+*_BuiltData.uasset

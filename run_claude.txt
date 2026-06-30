@@ -1,0 +1,4 @@
+set ANTHROPIC_AUTH_TOKEN=ollama
+set ANTHROPIC_API_KEY=""
+set ANTHROPIC_BASE_URL=http://localhost:11434
+set ANTHROPIC_MODEL=maxwell1500/ornith-35b:Q4_K_M

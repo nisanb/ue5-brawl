@@ -1,0 +1,25 @@
+{
+  "id": "hyper-ue-mcp-full",
+  "name": "Hyper UE MCP Full",
+  "version": "0.1.0",
+  "kind": "hyper_ue_full",
+  "priority": 95,
+  "transport": "stdio",
+  "description": "Bundled standalone MCP runtime for the full Hyper UE tool surface. It is shipped inside HyperAIStudio and can be enabled, disabled, or stopped from HyperAIStudio once the UI wiring is added.",
+  "tool_manifest": "RuntimeSource/tool_manifest.json",
+  "runtime_exe": "Runtime/hyper-agent-server.exe",
+  "source_server": "RuntimeSource/server.py",
+  "fallback_server": "RuntimeSource/hyper_ue_mcp_stdio.py",
+  "http_bridge": "RuntimeSource/http_bridge.py",
+  "default_stdio": true,
+  "http_bridge_included": true,
+  "http_bridge_default_port": 8765,
+  "tool_count": 534,
+  "module_count": 82,
+  "notes": [
+    "This is not a separate Unreal plugin.",
+    "HyperAIStudio owns delivery and configuration of this MCP runtime.",
+    "The runtime stays local-only and talks to the Hyper UE editor bridge on 127.0.0.1.",
+    "The optional HTTP bridge is included but should stay loopback-only unless the user explicitly opts into remote binding."
+  ]
+}

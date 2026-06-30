@@ -1,0 +1,16 @@
+{
+  "id": "hyper-knowledge-mcp",
+  "name": "Hyper Knowledge MCP",
+  "version": "0.1.0",
+  "kind": "hyper_knowledge",
+  "tool_prefix": "hyper_knowledge",
+  "priority": 70,
+  "description": "Packaged knowledge/search MCP for HyperAIStudio docs and curated project context.",
+  "intended_use": "Use this for HyperAIStudio docs, product notes, generated context, and local guidance. It exposes real project-root search/read tools. Use Epic unreal-mcp for live editor actions.",
+  "categories": [
+    { "name": "HyperAIStudio docs", "examples": "first run, setup, agents, MCP profiles, troubleshooting" },
+    { "name": "Generated context", "examples": ".hyperai/context markdown and JSON packages" },
+    { "name": "Project guidance", "examples": "AGENTS.md, CLAUDE.md, generated instructions" }
+  ],
+  "notes": "No secrets are stored in this profile. It searches safe project knowledge roots such as AGENTS.md, CLAUDE.md, Plan, Docs, plugin docs, and .hyperai context packs."
+}

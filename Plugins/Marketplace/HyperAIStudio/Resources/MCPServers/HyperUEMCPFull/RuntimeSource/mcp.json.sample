@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "ue5-mcp": {
+            "type": "stdio",
+            "command": "${workspaceFolder}/Plugins/UE5MCP/MCPServer/dist/ue5-mcp-server.exe"
+        }
+    }
+}

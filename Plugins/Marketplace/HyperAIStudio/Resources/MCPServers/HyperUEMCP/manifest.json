@@ -1,0 +1,24 @@
+{
+  "id": "hyper-ue-mcp",
+  "name": "Hyper UE MCP",
+  "version": "0.1.0",
+  "kind": "hyper_ue",
+  "tool_prefix": "hyper_ue",
+  "priority": 95,
+  "description": "Packaged HyperAIStudio-owned optional Unreal MCP profile that wraps the live Epic Unreal MCP endpoint with a small, explicit stdio tool surface.",
+  "intended_use": "Keep Epic unreal-mcp as the locked primary live editor MCP. Use Hyper UE MCP when an external agent explicitly needs a packaged stdio route to list toolsets, describe toolsets, or dispatch one Unreal MCP tool.",
+  "imported_surface": {
+    "source_note": "Derived from the Hyper UE MCP product direction; not a runtime dependency on D:/Repositories/UE5MCP.",
+    "tool_count_target": 534,
+    "module_count_target": 82
+  },
+  "categories": [
+    { "name": "Scene and actors", "examples": "actors, transforms, components, level organization" },
+    { "name": "Assets and materials", "examples": "asset graph, meshes, textures, materials, data assets" },
+    { "name": "Blueprints", "examples": "graph inspection, node context, references, comments" },
+    { "name": "Animation and Control Rig", "examples": "animation assets, keyframes, rigs, retargeting support" },
+    { "name": "UI and widgets", "examples": "UMG widgets, layout inspection, UI workflow automation" },
+    { "name": "Diagnostics and workflow", "examples": "logs, audits, console, project settings, automation helpers" }
+  ],
+  "notes": "This packaged server exposes real status, tools/list, list_toolsets, describe_toolset, and call_tool wrappers over the live local Unreal MCP endpoint. It does not copy the old UE5MCP implementation."
+}

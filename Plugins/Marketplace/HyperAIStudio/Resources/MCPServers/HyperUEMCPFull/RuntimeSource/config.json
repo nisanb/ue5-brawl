@@ -1,0 +1,10 @@
+{
+    "ue5_host": "127.0.0.1",
+    "ue5_port": 55557,
+    "sse_port": 55558,
+    "http_bridge_port": 8765,
+    "companion_port": 8766,
+    "server_name": "hyper-ue-mcp-full",
+    "server_version": "0.1.0",
+    "disabled_tools": ["execute_python"]
+}

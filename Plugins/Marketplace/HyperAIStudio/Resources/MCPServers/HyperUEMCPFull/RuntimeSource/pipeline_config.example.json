@@ -1,0 +1,40 @@
+{
+  "stages": {
+    "sync": [
+      {
+        "command": "source_control_operation",
+        "params": {
+          "operation": "sync",
+          "files": "{{files}}"
+        }
+      }
+    ],
+    "compile": [
+      {
+        "command": "live_coding",
+        "params": {
+          "operation": "compile"
+        }
+      }
+    ],
+    "validate": [
+      {
+        "command": "validate_asset_references",
+        "params": {
+          "path": "{{path}}"
+        }
+      },
+      {
+        "command": "execute_console_command",
+        "params": {
+          "command": "MAP CHECK"
+        }
+      }
+    ],
+    "test": [],
+    "cook": [],
+    "package": [],
+    "archive": [],
+    "post_actions": []
+  }
+}
